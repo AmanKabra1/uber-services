@@ -1,0 +1,12 @@
+### GET RIDER COORDINATES
+GET http://localhost:3002/rider-coordinates 
+
+### POST RIDER COORDINATES
+POST http://localhost:3002/rider-coordinates
+Content-Type: application/json
+
+{
+    "lat":122.55,
+    "lng":122345554.56,
+    "rider":"dfeedss345678654wbjio"
+}
